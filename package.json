@@ -1,0 +1,31 @@
+{
+  "name": "company-enrichment-service",
+  "version": "1.0.0",
+  "description": "TypeScript module demonstrating clean architecture for external API integration",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "demo": "node --env-file=.env --import tsx/esm demo.ts",
+    "serve": "node --env-file=.env --import tsx/esm src/http/index.ts",
+    "mcp": "node --env-file=.env --import tsx/esm src/mcp/index.ts",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@fastify/rate-limit": "^10.3.0",
+    "@fastify/swagger": "^9.7.0",
+    "@fastify/swagger-ui": "^5.2.5",
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "fastify": "^5.8.4",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vitest/coverage-v8": "^3.2.4",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^3.2.4"
+  }
+}
